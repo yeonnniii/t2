@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>알록달록 구구단 대모험</title>
+    <!-- 귀여운 폰트 적용 (Jua) -->
+    <link href="https://fonts.googleapis.com/css2?family=Jua&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div id="app">
+        <!-- Start Screen -->
+        <div id="start-screen" class="screen active">
+            <h1>🌈 구구단 대모험 🌈</h1>
+            <p>신나는 구구단 게임을 시작해볼까?</p>
+            <button id="start-btn" class="bouncy-btn">시작하기!</button>
+        </div>
+
+        <!-- Game Screen -->
+        <div id="game-screen" class="screen">
+            <div class="header">
+                <div class="score-board">⭐ 점수: <span id="score">0</span></div>
+                <div class="progress">문제: <span id="current-question">1</span> / 10</div>
+            </div>
+            
+            <div class="question-container">
+                <div id="question" class="question-text">2 x 3 = ?</div>
+            </div>
+
+            <div class="input-container">
+                <input type="number" id="answer-input" placeholder="정답은?" autofocus>
+                <button id="submit-btn" class="bouncy-btn small">확인</button>
+            </div>
+            
+            <div id="feedback" class="feedback-text"></div>
+        </div>
+
+        <!-- Result Screen -->
+        <div id="result-screen" class="screen">
+            <h1>🎉 대단해! 🎉</h1>
+            <p>너의 최종 점수는...</p>
+            <div class="final-score"><span id="final-score">0</span> 점!</div>
+            <p id="result-message"></p>
+            <button id="restart-btn" class="bouncy-btn">다시 하기</button>
+        </div>
+    </div>
+    
+    <script src="script.js"></script>
+</body>
+</html>
